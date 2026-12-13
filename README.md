@@ -2,9 +2,9 @@
 
 A cozy, animated pixel-art Christmas scene for Windows.
 
-![Christmas Fireside on Christmas Eve](screenshot.png)
-
 The fire roars, candles flicker, the tree lights blink, snow falls outside the window and music box carols play. The mantel clock shows your PC's time. It was inspired by the Christmas demos of years past, including the 1988 Sierra Christmas card and our own [XMAS 99 Demo](https://github.com/StriderTR/XMAS99) for the TI-99/4A.
+
+<p align="center"><img src="screenshot.png" alt="Christmas Fireside on Christmas Eve"></p>
 
 ## Download
 
